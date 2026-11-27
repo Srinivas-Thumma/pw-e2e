@@ -9,7 +9,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/<your-username>/playwright-ecommerce.git'
+                git branch: 'main', url: 'https://github.com/Srinivas-Thumma/pw-e2e.git'
             }
         }
 
